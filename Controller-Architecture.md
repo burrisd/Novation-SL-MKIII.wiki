@@ -6,15 +6,16 @@ A page is a logical container for the surface elements of your driver where the 
 * Pages Page - Controls for instruments/VSTs.
 ## Subpages
 A subpage is a logical container that provides similar functionality as a page but for multiple mapping of a subset of controls contained on the parent page. The subpage is not used by the Mapping Assistant at this time. Controls intended for subpages must be created and mapped in the JavaScript ES5 code. 
-## Buttons
-## Knobs
-## Faders
-## Labels
-## Push Encoders
-## Modulation and Pitch Wheels
-## Trigger Pads
-## XY Pads
-## XY Joysticks
-## Lamp
-## Blind Panels
-## Piano Keys
+## Controls
+* Buttons
+* Knobs
+* Faders
+* Labels
+* Push Encoders
+* Modulation and Pitch Wheels
+* Trigger Pads
+* XY Pads
+* XY Joysticks
+* Lamp
+* Blind Panels
+* Piano Keys
